@@ -1,7 +1,2 @@
-pip install -r scripts/requirements.txt
-
-python scripts/load_coco_dataset.py
-
-
-npm run generate-training
-
+npm install
+npm run dev
