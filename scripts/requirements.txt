@@ -1,0 +1,2 @@
+# For load_coco_dataset.py (Kaggle COCO 2017 loader)
+kagglehub[pandas-datasets]

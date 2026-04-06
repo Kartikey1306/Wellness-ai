@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X POST http://localhost:3000/api/run -H \"Content-Type: application/json\" -H \"Accept: text/event-stream\" -d '{\"\"\"\"message\"\"\"\":\"\"\"\"tell me a quick joke\"\"\"\",\"\"\"\"history\"\"\"\":[],\"\"\"\"inputType\"\"\"\":\"\"\"\"text\"\"\"\",\"\"\"\"lang\"\"\"\":\"\"\"\"en\"\"\"\"}')",
+      "Bash(node scripts/test-all.mjs)",
+      "Bash(npm install:*)",
+      "Bash(curl -s -X POST http://localhost:3000/api/run -H \"Content-Type: application/json\" -d '{\"\"\"\"message\"\"\"\":\"\"\"\"hey\"\"\"\",\"\"\"\"history\"\"\"\":[],\"\"\"\"inputType\"\"\"\":\"\"\"\"text\"\"\"\"}')",
+      "Bash(curl -v -X POST http://localhost:3000/api/run -H \"Content-Type: application/json\" -d '{\"\"\"\"message\"\"\"\":\"\"\"\"hey\"\"\"\",\"\"\"\"history\"\"\"\":[],\"\"\"\"inputType\"\"\"\":\"\"\"\"voice\"\"\"\"}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/run -H \"Content-Type: application/json\" -H \"Accept: text/event-stream\" -d '{\"\"\"\"message\"\"\"\":\"\"\"\"hey\"\"\"\",\"\"\"\"history\"\"\"\":[],\"\"\"\"inputType\"\"\"\":\"\"\"\"text\"\"\"\"}')",
+      "Bash(node -e \":*)",
+      "Bash(curl -s --connect-timeout 5 https://api.anthropic.com)",
+      "Bash(node --dns-result-order=ipv4first -e \":*)"
+    ]
+  }
+}
